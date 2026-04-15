@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Xadrez</title>
+</head>
+<body>
+    <div class="tabuleiro">
+        <div class="linha">
+            <div class="square indice">8</div>
+            <div class="square white border-top border-left">
+                <img src="./assets/torre_black.png" alt="torre preta" class="peca">
+            </div>
+            <div class="square black border-top">
+                <img src="./assets/cavaleiro_black.png" alt="cavalo preto" class="peca">
+            </div>
+            <div class="square white border-top">
+                <img src="./assets/bispo_black.png" alt="bispo preto" class="peca">
+            </div>
+            <div class="square black border-top">
+                <img src="./assets/rainha_black.png" alt="rainha preta" class="peca">
+            </div>
+            <div class="square white border-top">
+                <img src="./assets/rei_black.png" alt="rei preto" class="peca">
+            </div>
+            <div class="square black border-top">
+                <img src="./assets/bispo_black.png" alt="bispo preto" class="peca">
+            </div>
+            <div class="square white border-top">
+                <img src="./assets/cavaleiro_black.png" alt="cavalo preto" class="peca">
+            </div>
+            <div class="square black border-top border-right">
+                <img src="./assets/torre_black.png" alt="torre preta" class="peca">
+            </div>
+        </div>
+        <div class="linha">
+            <div class="square indice">7</div>
+            <div class="square black border-left">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+            <div class="square white border-right">
+                <img src="./assets/penhor_black.png" alt="peão preto" class="peca">
+            </div>
+        </div>
+        <div class="linha">
+            <div class="square indice">6</div>
+            <div class="square white border-left"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black border-right"></div>
+        </div>
+        <div class="linha">
+            <div class="square indice">5</div>
+            <div class="square black border-left"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white border-right"></div>
+        </div>
+        <div class="linha">
+            <div class="square indice">4</div>
+            <div class="square white border-left"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black border-right"></div>
+        </div>
+        <div class="linha">
+            <div class="square indice">3</div>
+            <div class="square black border-left"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white"></div>
+            <div class="square black"></div>
+            <div class="square white border-right"></div>
+        </div>
+        <div class="linha">
+            <div class="square indice">2</div>
+            <div class="square white border-left">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square black">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square white">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+            <div class="square black border-right">
+                <img src="./assets/penhor_white.png" alt="peão branco" class="peca">
+            </div>
+        </div>
+        <div class="linha">
+            <div class="square indice">1</div>
+            <div class="square black border-left border-bottom">
+                <img src="./assets/torre_white.png" alt="torre branca" class="peca">
+            </div>
+            <div class="square white border-bottom">
+                <img src="./assets/cavaleiro_white.png" alt="bispo branco" class="peca">
+            </div>
+            <div class="square black border-bottom">
+                <img src="./assets/bispo_white.png" alt="bispo branco" class="peca">
+            </div>
+            <div class="square white border-bottom">
+                <img src="./assets/rainha_white.png" alt="rainha branca" class="peca">
+            </div>
+            <div class="square black border-bottom">
+                <img src="./assets/rei_white.png" alt="rei branco" class="peca">
+            </div>
+            <div class="square white border-bottom">
+                <img src="./assets/bispo_white.png" alt="bispo branco" class="peca">
+            </div>
+            <div class="square black border-bottom">
+                <img src="./assets/cavaleiro_white.png" alt="bispo branco" class="peca">
+            </div>
+            <div class="square white border-right border-bottom">
+                <img src="./assets/torre_white.png" alt="torre branca" class="peca">
+            </div>
+        </div>
+        <div class="linha">
+            <div class="square indice"></div>
+            <div class="square indice">a</div>
+            <div class="square indice">b</div>
+            <div class="square indice">c</div>
+            <div class="square indice">d</div>
+            <div class="square indice">e</div>
+            <div class="square indice">f</div>
+            <div class="square indice">g</div>
+            <div class="square indice">h</div>
+        </div>
+    </div>
+</body>
+</html>

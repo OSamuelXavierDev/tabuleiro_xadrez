@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.tabuleiro {
+    display: flex;
+    flex-direction: column;
+}
+
+.linha {
+    display: flex;
+    flex-direction: row;
+}
+
+.square {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+}
+
+.white {
+    background-color: white;
+}
+
+.black {
+    background-color: gray;
+}
+
+.indice {
+    background-color: transparent;
+    font-weight: bold;
+}
+
+.peca {
+    width: 35px;
+    height: 35px;
+}
+
+.border-top {
+    border-top: 2px solid black;
+}
+.border-bottom {
+    border-bottom: 2px solid black;
+}
+.border-left {
+    border-left: 2px solid black;
+}
+.border-right {
+    border-right: 2px solid black;
+}
